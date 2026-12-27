@@ -1,0 +1,13 @@
+{
+  "repo": "rahmanef63/template-riset-kit",
+  "slug": "riset-kit",
+  "foreignSlug": "personal-brand-os",
+  "title": "Riset Kit",
+  "baseMainSha": "28df5e436823b8a1920fb46f4331b281b2e154b2",
+  "candidateSourceCommit": "8c2741f",
+  "branch": "staging",
+  "additivePath": "svelte-rust-candidate",
+  "licenseAdded": false,
+  "priorCandidate": "db73a0ffd341563b792c864cdbfcec76a831c297",
+  "repositoryId": 1256521919
+}

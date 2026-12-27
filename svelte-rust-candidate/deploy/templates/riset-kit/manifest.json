@@ -1,0 +1,52 @@
+{
+  "slug": "riset-kit",
+  "title": "Riset Kit",
+  "sourceRepo": "https://github.com/rahmanef63/template-riset-kit",
+  "sourceCommit": "28df5e436823b8a1920fb46f4331b281b2e154b2",
+  "proposedTargetBranch": "staging",
+  "starterLineage": {
+    "repo": "https://github.com/rahmanef63/template-svelte-rust-starter",
+    "commit": "8ca1be2550b7b9fbfb7f972d8bcaa5c8794cd70d"
+  },
+  "portalListed": true,
+  "legacyLiveDemoSeparate": "https://riset-kit.vercel.app",
+  "runtimeRequirements": {
+    "rustBackend": "brand-pilot",
+    "systemLibs": [
+      "libwebp7"
+    ],
+    "node": ">=26.0.0",
+    "bun": "1.5.0",
+    "singleTemplateEnv": "PILOT_TEMPLATE=riset-kit"
+  },
+  "schemaTables": {
+    "v1Count": 11,
+    "uncoveredCount": 8,
+    "v2TotalCount": 19,
+    "v1Tables": [
+      "risetDocuments",
+      "risetNotes",
+      "risetCitations",
+      "risetLitReviews",
+      "risetAiSessions",
+      "risetProjects",
+      "risetDatasets",
+      "risetCollaborators",
+      "pages",
+      "landingSections",
+      "siteSettings"
+    ],
+    "uncoveredTables": [
+      "risetPublications",
+      "risetInsights",
+      "risetReadingList",
+      "subscribers",
+      "risetAboutPrinciples",
+      "risetAboutTimeline",
+      "comment_threads",
+      "notion_docs"
+    ]
+  },
+  "paymentFeature": false,
+  "releaseState": "local-staging-prep-only"
+}
